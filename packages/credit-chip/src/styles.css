@@ -1,0 +1,105 @@
+.credit-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 6px 9px;
+  font:
+    600 11px/1.4 system-ui,
+    sans-serif;
+  cursor: pointer;
+}
+.credit-chip > span {
+  opacity: 0.65;
+}
+.credit-chip--ok {
+  background: #dcefe3;
+  color: #245d3e;
+}
+.credit-chip--warning {
+  background: #fff0cf;
+  color: #795417;
+}
+.credit-chip--critical {
+  background: #fbe0df;
+  color: #942f36;
+}
+.credit-chip--neutral {
+  background: #eeece8;
+  color: #625e58;
+}
+.credit-chip:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.credit-chip-dialog {
+  box-sizing: border-box;
+  width: min(440px, calc(100% - 24px));
+  max-height: 85dvh;
+  overflow: auto;
+  border: 1px solid #d5ded7;
+  border-radius: 16px;
+  padding: 22px;
+  background: #fafaf7;
+  color: #324a39;
+  font:
+    14px/1.5 system-ui,
+    sans-serif;
+}
+.credit-chip-dialog::backdrop {
+  background: #0007;
+}
+.credit-chip-dialog h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+.credit-chip-dialog p {
+  margin: 12px 0;
+}
+.credit-chip-dialog a {
+  color: #41604d;
+  text-decoration: underline;
+}
+.credit-chip-amount {
+  display: block;
+  font-size: 25px;
+}
+.credit-chip-dialog label {
+  display: block;
+  font-weight: 600;
+}
+.credit-chip-dialog input {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #bac9bf;
+  border-radius: 8px;
+  background: white;
+  color: #263e2c;
+  font: inherit;
+}
+.credit-chip-dialog button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #41604d;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+.credit-chip-dialog .credit-chip-close {
+  margin-top: 16px;
+  background: #e4e9e2;
+  color: #324a39;
+}
+.credit-chip-dialog button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.credit-chip-dialog [role="alert"] {
+  color: #942f36;
+}
